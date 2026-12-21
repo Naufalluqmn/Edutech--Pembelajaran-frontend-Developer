@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi & Kartu Identitas Digital</title>
+    <link rel="stylesheet" href="LoginUser.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="formContainer" class="form-container">
+            <h1>Form Registrasi Mahasiswa</h1>
+            <p>Silakan isi data diri Anda untuk masuk</p>
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" required>
+                    <span class="error-message" id="namaError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="nim">Nomor Induk Mahasiswa (NIM)</label>
+                    <input type="text" id="nim" name="nim" placeholder="Diawali 1 huruf, dilanjutkan 11 digit angka" required>
+                    <span class="error-message" id="nimError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="agama">Agama</label>
+                    <select id="agama" name="agama" required>
+                        <option value="">Pilih Agama</option>
+                        <option value="Islam">Islam</option>
+                        <option value="Kristen">Kristen</option>
+                        <option value="Katolik">Katolik</option>
+                        <option value="Hindu">Hindu</option>
+                        <option value="Budha">Budha</option>
+                    </select>
+                    <span class="error-message" id="agamaError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="alamat">Alamat</label>
+                    <input type="text" id="alamat" name="alamat">
+                    <span class="error-message" id="alamatError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">No. Telepon</label>
+                    <input type="tel" id="telepon" name="telepon">
+                    <span class="error-message" id="teleponError"></span>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="LoginUser.js"></script>
+</body>
+</html>
